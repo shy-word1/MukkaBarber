@@ -126,3 +126,47 @@ h1 em, h2 em { color: var(--red-bright); font-weight: 500; }
 
 /* Componentes da lista de serviços e fallback de imagens */
 .service-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;padding:22px 4px}.service-row h3{margin:0;font-size:16px;font-weight:600}.service-row p{margin:6px 0 0;color:#777;font-size:12px;line-height:1.5}.service-price{color:var(--red-dark);font-size:17px;font-weight:700;white-space:nowrap}@media(max-width:520px){.service-row{padding:18px 0}.service-row h3{font-size:14px}.service-price{font-size:15px}}.image-fallback{display:grid;place-items:center;width:100%;height:100%;min-height:180px;background:linear-gradient(135deg,#181818,#080808);color:#c92332;font:600 12px/1.6 'DM Sans',sans-serif;letter-spacing:.18em;text-align:center;padding:20px}
+
+/* MUKKA BARBER — identidade original: preto, branco e minimalismo */
+:root{color-scheme:dark;--bg:#080808;--surface:#111;--surface-2:#171717;--text:#f5f5f5;--muted:#a1a1a1;--red:#fff;--red-bright:#fff;--red-dark:#111;--line:rgba(255,255,255,.13)}
+body{background:#080808;color:#f5f5f5}
+.announcement{background:#f5f5f5;color:#090909}
+.header{background:rgba(8,8,8,.96);border-color:#252525}
+.brand-mark{background:#f5f5f5;color:#090909}
+.brand-name small{color:#aaa}
+.nav{color:#ddd}
+.nav a:not(.nav-cta):hover,.footer a:hover{color:#fff}
+.nav-cta{border-color:#fff;color:#fff}
+.nav-cta:hover{background:#fff;color:#080808}
+.hero{background:#080808}
+.eyebrow>span{background:#fff;box-shadow:none}
+h1 em,h2 em{color:#fff}
+.hero-highlight strong{color:#fff}
+.button-light{background:#fff;color:#080808;border-color:#fff}
+.button-light:hover{background:#ddd;border-color:#ddd}
+.button-dark{background:#111;border-color:#fff;color:#fff}
+.hero-proof i{background:#777}
+.hero-image{background:#111}
+.hero-image:after{background:linear-gradient(145deg,rgba(255,255,255,.06),transparent 55%)}
+.hero-image-caption b,.hero-bottom a{color:#fff}
+.scroll-line{background:#555}
+.services,.gallery,.location{background:#f3f3f3;color:#111}
+.eyebrow.dark{color:#666}
+h1 em,h2 em{color:inherit;text-decoration:underline;text-decoration-color:#888;text-decoration-thickness:1px;text-underline-offset:8px}
+.service-price,.dark-link{color:#111}
+.manifesto{background:#101010}
+.photo-label{background:#fff;color:#111}
+.light-link{color:#fff}
+.booking{background:#080808}
+.booking-card{background:#111;box-shadow:inset 3px 0 #fff}
+.booking-index,.message-status{color:#fff!important}
+.map-cross{color:#555}
+.map-label{border-left-color:#111}
+.map-link{color:#111}
+.footer{background:#050505;color:#aaa}
+.service-row{border-color:rgba(0,0,0,.18)}
+.service-row h3{color:#111}
+.service-row p{color:#666}
+.service-price{color:#111}
+.image-fallback{background:#111;color:#fff;border:1px solid #333}
+@media(max-width:800px){.nav{background:#0b0b0b;border-color:#333}}
